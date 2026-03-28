@@ -1,0 +1,23 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import GridEmpleos from "@/components/GridEmpleos";
+---
+
+<Layout
+	title='Empleos | Mujer, la Educación es Poder'
+	description='Descubre oportunidades laborales, conecta con nuestro personal y se parte de nosotros en ONG Mujer Educación es Poder'
+	keywords='empleos, oportunidades laborales, trabajar, ONG, Perú'
+>
+	<div class='flex px-4 pb-4 gap-4 md:px-12 md:pb-6 md:gap-6 lg:px-16 lg:py-8 lg:gap-8 2xl:mx-24 flex-col items-center self-stretch'>
+		<div class='flex flex-col items-center gap-2 lg:gap-4 self-stretch'>
+			<p class='font-heading1 text-center'>Únete a nuestro equipo</p>
+			<span class='font-sm xl:font-base text-center'
+				>Descubre oportunidades laborales, conecta con nuestro personal y se parte de nosotros, brindamos empleo sin cobrar ni un sol a las trabajadoras que buscan una oportunidad, garantizando un
+				proceso seguro y acompañamiento en su colocación para un trabajo estable y digno.</span
+			>
+		</div>
+		<div class='flex flex-col items-start gap-4 2xl:gap-8 self-stretch'>
+			<GridEmpleos client:only='react' />
+		</div>
+	</div>
+</Layout>

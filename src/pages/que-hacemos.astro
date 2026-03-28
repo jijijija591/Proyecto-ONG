@@ -1,0 +1,99 @@
+---
+import Button from "@/components/Button.astro";
+import CardProgram from "@/components/CardProgram.astro";
+import Layout from "@/layouts/Layout.astro";
+import { Image } from "astro:assets";
+---
+
+<Layout
+	title='¿Qué hacemos? | Mujer, la Educación es Poder'
+	description='Conoce nuestros programas y proyectos que transforman vidas a través de la educación y el apoyo integral. Descubre cómo empoderamos a mujeres en situación de vulnerabilidad en Perú.'
+	keywords='qué hacemos, programas educativos, capacitación, apoyo emocional, empoderamiento, ONG, Perú'
+>
+	<div class='flex w-full flex-col justify-center items-center h-44 md:h-[298px] lg:h-[450px] xl:h-[528px] self-stretch bg-neutral-950/25'>
+		<Image width={2499} height={1668} loading={"eager"} src='/imgs/bannerQuehacemos.jpeg' alt='Fondo' class='object-cover w-full h-44 md:h-[298px] lg:h-[450px] xl:h-[528px] brightness-50' />
+		<h1 class='font-heading1 absolute text-neutral-50'>¿Qué hacemos?</h1>
+	</div>
+	<div class='flex flex-col justify-center items-center self-stretch mb-4 max-md:mt-2 md:mb-6 lg:mb-8 2xl:mb-16'>
+		<div class='flex flex-col items-start self-stretch pt-3 pb-8 gap-6 md:px-12 md:py-8 md:gap-8 lg:gap-8 lg:px-16 lg:py-8 xl:gap-16 xl:px-24'>
+			<div class='flex max-md:flex-col items-center self-stretch max-md:px-4 gap-2 md:gap-4 md:py-2'>
+				<p class='font-bold w-full text-center font-sm md:font-xl xl:font-lg 2xl:font-xl'>¿Qué hacemos?</p>
+				<div class='bg-neutral-400 h-0.5 w-24 md:h-28 md:w-0.5'></div>
+				<p class='text-center font-xs md:font-sm lg:font-base lg:font-sm 2xl:font-base'>
+					En ONG Mujer Educación es Poder, estamos comprometidos con empoderar a las mujeres a través de la educación y la formación integral. Nuestro objetivo es reducir la desigualdad de género y
+					promover la equidad mediante programas educativos que abordan las necesidades específicas de las mujeres y niñas en nuestra comunidad.
+				</p>
+			</div>
+			<div class='flex flex-col items-center self-stretch md:items-start gap-4 max-md:px-4 md:gap-2 md:py-2 lg:py-4 lg:gap-4'>
+				<h2 class='font-sm font-bold md:font-xl'>Nuestros programas</h2>
+				<div class='w-28 h-0.5 bg-neutral-400'></div>
+				<div class='flex max-md:flex-col justify-center items-center self-stretch gap-6 md:gap-2.5 lg:gap-6'>
+					<CardProgram
+						title='Alfabetización y Educación Básica'
+						description='Ofrecemos clases de alfabetización y educación básica para mujeres de todas las edades, ayudándolas a adquirir las habilidades necesarias para su desarrollo personal y profesional.'
+						icon='/icons/iconProgram1.svg'
+					/>
+					<CardProgram
+						title='Capacitación en Habilidades Técnicas y Profesionales'
+						description='Proporcionamos formación en habilidades técnicas y profesionales que permiten a las mujeres acceder a mejores oportunidades laborales y emprender sus propios negocios.'
+						icon='/icons/iconProgram2.svg'
+					/>
+					<CardProgram
+						title='Apoyo Psicológico y Emocional:'
+						description='Contamos con servicios de apoyo psicológico y emocional para ayudar a las mujeres a superar desafíos personales y fortalecer su autoestima.'
+						icon='/icons/iconProgram3.svg'
+					/>
+					<CardProgram
+						title='Oficina de Bolsa de Trabajo'
+						description='Nuestra Bolsa de Trabajo de la ONG Mujer, la Educación es Poder, gracias a la colaboración de la agencia de empleo Nanas & Amas, ofrece oportunidades laborales para nanas, niñeras y cuidadoras del hogar, conectándolas con familias que necesitan sus servicios.'
+						icon='/icons/iconProgram4.svg'
+					/>
+				</div>
+			</div>
+		</div>
+
+		<div class='flex flex-col justify-center items-center self-stretch max-md:gap-1 max-md:pt-3 max-md:pb-3.5 md:py-8 md:px-12 md:gap-5 bg-pink-100'>
+			<h2 class='font-xl font-bold flex w-full flex-col justify-center text-center'>Proyectos Futuros</h2>
+			<div class='flex justify-center items-center self-stretch max-md:flex-col max-md:px-4 gap-4 md:gap-5 lg:gap-8 2xl:px-16'>
+				<div class='flex flex-col items-center flex-1 self-stretch rounded-xl border-2 border-purple-200 bg-purple-100 py-4 px-2 gap-2.5 md:px-3.5 md:py-6 lg:px-6 lg:py-6 xl:py-12 2xl:px-12'>
+					<p class='font-base md:font-base self-stretch font-bold text-center'>Expansión Internacional</p>
+					<p class='font-xs md:font-sm flex-1 self-stretch text-center'>
+						Replicaremos nuestro modelo en países como España, formando alianzas estratégicas con ONGs, empresas y gobiernos. Adaptaremos los programas a cada contexto cultural, manteniendo el enfoque
+						en educación, empoderamiento y apoyo emocional.
+					</p>
+				</div>
+				<div class='flex flex-col items-center flex-1 self-stretch rounded-xl border-2 border-purple-200 bg-purple-100 py-4 px-2 gap-2.5 md:px-3.5 md:py-6 lg:px-6 lg:py-6 xl:py-12 2xl:px-12'>
+					<p class='font-base md:font-base self-stretch font-bold text-center'>Plataforma digital educativa</p>
+					<p class='font-xs md:font-sm flex-1 self-stretch text-center'>
+						Desarrollaremos una plataforma virtual con cursos gratuitos sobre desarrollo personal, finanzas y habilidades laborales. Traduciremos los contenidos a idiomas como inglés y francés para
+						impactar a mujeres en diversas regiones del mundo.
+					</p>
+				</div>
+				<div class='flex flex-col items-center flex-1 self-stretch rounded-xl border-2 border-purple-200 bg-purple-100 py-4 px-2 gap-2.5 md:px-3.5 md:py-6 lg:px-6 lg:py-6 xl:py-12 2xl:px-12'>
+					<p class='font-base md:font-base self-stretch font-bold text-center'>Talleres de salud mental y bienestar</p>
+					<p class='font-xs md:font-sm flex-1 self-stretch text-center'>
+						Ofreceremos talleres gratuitos en manejo del estrés, ansiedad y autoestima, en colaboración con psicólogos y terapeutas, promoviendo el bienestar emocional de las participantes.
+					</p>
+				</div>
+			</div>
+		</div>
+
+		<div class='relative h-[200px] min-[420px]:h-[170px] md:h-[184px] lg:h-[350px] xl:h-[329px] 2xl:h-[419px] w-full'>
+			<Image width={1526} height={1371} src='/imgs/Voluntarios.png' alt='Voluntarios' class='object-cover w-full h-full filter brightness-[.25]' />
+			<div class='absolute inset-0 flex flex-col items-start z-50 text-white px-4 py-3.5 gap-6 md:mx-12 md:py-8 md:gap-4 lg:gap-5 lg:px-16 lg:py-16 2xl:gap-16 2xl:mx-3 2xl:py-16'>
+				<h2 class='self-stretch font-bold font-base md:font-xl xl:font-lg 2xl:font-xl'>Red internacional de voluntarios</h2>
+				<div class='flex self-stretch items-start max-md:flex-col max-md:pl-10 gap-3 font-sm md:font-base xl:font-sm 2xl:font-base md:ml-32 md:gap-10 lg:mx-32 lg:gap-20 xl:gap-20'>
+					<p class='w-fit'>Reclutaremos voluntarios en diferentes países para atender llamadas según su disponibilidad horaria, asegurando una cobertura global.</p>
+					<p class='w-fit'>Trabajaremos en colaboración con instituciones locales e internacionales para replicar este modelo en otros países.</p>
+				</div>
+			</div>
+		</div>
+		<div class='flex flex-col items-center self-stretch px-4 pt-5 pb-2.5 gap-5 md:gap-5 md:py-8 md:px-12 lg:mx-16 lg:gap-11 xl:mx-24 xl:my-16'>
+			<p class='font-xl self-stretch text-center font-bold'>Únete a nuestra causa</p>
+			<p class='font-xs md:font-base text-center w-full'>
+				Invitamos a personas, empresas y organizaciones a colaborar con nuestra misión. Juntos podemos transformar la vida de millones de mujeres y construir un futuro más equitativo y solidario.
+			</p>
+			<Button text='Contáctanos' href='/contacto' />
+		</div>
+	</div>
+</Layout>

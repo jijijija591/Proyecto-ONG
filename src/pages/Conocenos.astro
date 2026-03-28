@@ -1,0 +1,102 @@
+---
+import Layout from "@layouts/Layout.astro";
+import CardEquipo from "../components/CardEquipo.astro";
+import Image from "astro/components/Image.astro";
+---
+
+<Layout
+	title='Conócenos | Mujer, la Educación es Poder'
+	description='Descubre quiénes somos, nuestra misión, visión y el equipo comprometido en empoderar a mujeres en situación de vulnerabilidad en Perú. Conócenos y únete a nuestro cambio social.'
+	keywords='conócenos, equipo, misión, visión, empoderamiento femenino, ONG, educación, Perú'
+>
+	<!--Banner -->
+	<div class='flex w-full flex-col justify-center items-center h-44 md:h-[298px] lg:h-[450px] xl:h-[528px] self-stretch bg-neutral-950/25'>
+		<Image src='/imgs/bannerConocenos.png' width={200} height={200} class='object-cover w-full h-44 md:h-[298px] lg:h-[450px] xl:h-[528px] brightness-50' alt='Conócenos' loading='eager' />
+		<h1 class='font-heading1 absolute text-neutral-50'>Conócenos</h1>
+	</div>
+	<!--Content -->
+	<div class='flex py-4 xl:py-16 flex-col justify-center items-center gap-16 self-stretch'>
+		<!--Item 1 -->
+		<div class='grid grid-cols-1 sm:flex justify-center items-center py-6 md:py-10 px-6 sm:px-12 md:px-16 lg:px-24 xl:px-32 gap-10 sm:gap-24 self-stretch bg-[#FCE7F3]'>
+			<Image
+				src='/imgs/conocenos/Conocenos.png'
+				width={437}
+				height={418}
+				class='size-[220px] md:size-[320px] lg:size-[420px] m-auto'
+				alt='imagen de conocenos mostrando a 3 chicas con un fondo rosa'
+			/>
+			<div class='flex flex-col justify-center items-center gap-4 flex-1 m-auto'>
+				<p class='font-bold font-xl'>Conócenos</p>
+				<p class='w-auto font-base overflow-hidden text-center text-ellipsis'>
+					En Mujer, la Educación es Poder, trabajamos desde 2017 para construir un mundo más justo y solidario, empoderando a mujeres trabajadoras del hogar y a todas aquellas en situación de
+					vulnerabilidad en Perú y en el mundo. Nuestro propósito es ofrecer herramientas educativas, apoyo emocional y oportunidades de desarrollo personal y profesional que les permitan alcanzar sus
+					metas, superar barreras sociales y económicas, y transformar sus vidas. Creemos que al empoderar a las mujeres, estamos transformando sociedades completas y fomentando el progreso social y
+					económico de nuestro país.
+				</p>
+			</div>
+		</div>
+		<!--Item 2 -->
+		<div class='grid grid-cols-1 sm:flex justify-center items-center py-6 md:py-10 px-6 sm:px-12 md:px-16 lg:px-24 xl:px-32 gap-10 sm:gap-24 self-stretch'>
+			<div class='flex flex-col justify-center items-center gap-4 flex-1 m-auto'>
+				<p class='font-lg font-bold'>Nuestra Misión</p>
+				<p class='font-base overflow-hidden text-center text-ellipsis'>
+					Brindar educación, orientación y apoyo integral a mujeres en situación de vulnerabilidad, promoviendo su desarrollo personal y profesional para garantizar igualdad de oportunidades,
+					erradicar la discriminación y fomentar su inclusión en el tejido social y laboral.
+				</p>
+			</div>
+			<Image
+				src='/imgs/conocenos/MisionConocenos.png'
+				width={417}
+				height={367}
+				class='size-[220px] md:size-[320px] lg:size-[420px] m-auto'
+				alt='imagen de mision mostrnado a un señor de polo azul en una habitacion blanca'
+			/>
+		</div>
+		<!--Item 3 -->
+		<div class='grid grid-cols-1 sm:flex justify-center items-center py-6 md:py-10 px-6 sm:px-12 md:px-16 lg:px-24 xl:px-32 gap-10 sm:gap-14 md:gap-24 self-stretch bg-[#FCE7F3]'>
+			<Image
+				src='/imgs/conocenos/VisionConocenos.png'
+				width={417}
+				height={367}
+				class='size-[220px] md:size-[320px] lg:size-[420px] m-auto'
+				alt='imagen de vision y conocenos mostrando a 3 chicas con un fondo rosa'
+			/>
+			<div class='flex flex-col justify-center items-center gap-4 flex-1 m-auto'>
+				<p class='font-lg font-bold'>Nuestra Visión</p>
+				<p class='font-base overflow-hidden text-center text-ellipsis'>
+					Ser reconocidos como una ONG líder en el empoderamiento de mujeres, estableciendo alianzas internacionales y ampliando nuestro impacto a través de iniciativas transformadoras que contribuyan
+					al desarrollo sostenible y a una sociedad más igualitaria.
+				</p>
+			</div>
+		</div>
+	</div>
+	<!--Nuestro Equipo -->
+	<div class='flex flex-col items-center gap-3 self-stretch py-6 xl:py-16 px-4 md:px-16 xl:px-24 w-auto'>
+		<div class='flex flex-col items-center gap-4 self-stretch'>
+			<p class='font-lg font-bold'>Nuestro Equipo</p>
+			<!--Contenido Equipo -->
+			<div class='grid grid-cols-2 sm:flex justify-center items-center gap-2 lg:gap-8 flex-1 w-full h-fit'>
+				<CardEquipo nombre='Carmen Flor Cruzado Chincha' image='/imgs/conocenos/Carmen Flor Cruzado CHINCHA.png' area='Vice Presidenta' />
+				<CardEquipo nombre='Sofia Beatriz Silva Santisteban Cruzado' image='/imgs/conocenos/Sofia Beatriz Silva Santisteban Cruzado.png' area='Presidenta' />
+				<CardEquipo nombre='Carlos Jaime Cabrera Cruzado' image='/imgs/conocenos/Carlos Jaime Cabrera Cruzado.png' area='Comisión de trabajo' />
+				<CardEquipo nombre='Yevin Enrique Bringas Villanueva' image='/imgs/conocenos/Yevin Enrique Bringas Villanueva.png' area='Tesorero' />
+			</div>
+		</div>
+	</div>
+	<!--Marcas -->
+	<div class='flex flex-col justify-center items-center gap-3 self-stretch py-10 px-6 sm:px-12 md:px-16 lg:px-24'>
+		<div class='flex flex-col justify-center items-center gap-6'>
+			<div class='flex flex-col items-center gap-4'>
+				<h2 class='font-bold font-lg'>Nuestras Marcas</h2>
+				<p class='font-base text-center'>Estamos orgullosos de nuestras certificaciones y colaboraciones:</p>
+			</div>
+			<div class='grid grid-cols-3 md:grid-cols-5 gap-4 items-center w-full'>
+				<Image width={200} height={200} src='/imgs/marcas/MiEnfermera.png' class='size-auto m-auto w-full' alt='Asociación Mujer, la Educación es Poder' />
+				<Image width={200} height={200} src='/imgs/marcas/Sbss.png' class='size-auto m-auto w-full' alt='Sbss' />
+				<Image width={200} height={200} src='/imgs/marcas/Silsan.png' class='size-auto m-auto w-full' alt='Silsan' />
+				<Image width={200} height={200} src='/imgs/marcas/NanasYAmas.png' class='size-auto m-auto w-full' alt='Nanas y Amas' />
+				<Image width={200} height={200} src='/imgs/marcas/ImportadoraSilsan.png' class='size-auto m-auto w-full' alt='Importadora Silsan' />
+			</div>
+		</div>
+	</div>
+</Layout>

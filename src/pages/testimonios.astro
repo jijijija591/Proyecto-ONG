@@ -1,0 +1,64 @@
+---
+import CardTestimonios from "@/components/CardTestimonios.astro";
+import Layout from "@/layouts/Layout.astro";
+import { Image } from "astro:assets";
+---
+
+<Layout
+	title='Testimonios | Mujer, la Educación es Poder'
+	description='Lee las experiencias y relatos de mujeres que han transformado sus vidas con nuestros programas. Descubre testimonios reales de empoderamiento y superación en nuestra ONG.'
+	keywords='testimonios, experiencias, empoderamiento, mujeres, educación, transformación, ONG, Perú'
+>
+	<div class='flex w-full flex-col justify-center items-center h-44 md:h-[298px] lg:h-[450px] xl:h-[528px] self-stretch bg-neutral-950/25'>
+		<Image width={300} height={175} loading={"eager"} src='/imgs/bannerTestimonios.png' alt='Fondo' class='object-cover w-full h-44 md:h-[298px] lg:h-[450px] xl:h-[528px] brightness-50' />
+		<h1 class='font-heading1 absolute text-neutral-50'>Testimonios</h1>
+	</div>
+	<div class='p-4 flex-col justify-start items-center gap-4 inline-flex md:py-6 md:px-12 md:gap-8 lg:py-8 lg:px-16 xl:gap-16 xl:px-8 xl:mt-16 xl:mb-8 2xl:mx-24 2xl:my-16 2xl:gap-24'>
+		<div class='self-stretch text-center text-neutral-950 font-sm md:font-lg xl:font-base 2xl:font-lg'>
+			Aquí encontrarás experiencias auténticas de personas que han confiado en nuestros servicios. Hemos recopilado testimonios de clientes satisfechos que destacan la calidad y el compromiso que
+			ofrecemos.
+		</div>
+		<div class='grid grid-cols-1 items-start gap-4 md:gap-y-8 md:grid-cols-2 lg:py-4 lg:gap-y-8 xl:p-0 2xl:gap-y-16 lg:gap-x-6 2xl:gap-x-10'>
+			<CardTestimonios
+				text={`Gracias a la ONG 'Mujer, la Educación es Poder', recibí capacitación en estimulación temprana, primeros auxilios y crianza respetuosa. No solo aprendí, sino que también me ayudaron a conseguir trabajo como nana. Ahora tengo un empleo estable y me siento más segura y valorada.`}
+				nombre='Ana Rodríguez'
+				titulo='Nana Certificada'
+			/>
+			<CardTestimonios
+				text={`Siempre quise mejorar mis oportunidades laborales, pero no sabía por dónde empezar. En la ONG me capacitaron en nutrición infantil y manejo de berrinches, y luego me ayudaron a encontrar trabajo en una familia que valora mi esfuerzo. Me siento empoderada y feliz con mi crecimiento profesional.`}
+				nombre='Carmen López'
+				titulo='Trabajadora del Hogar Profesional'
+			/>
+			<CardTestimonios
+				text={`Antes de entrar a la ONG, tenía dificultades para encontrar trabajo estable. Con su apoyo, me certifiqué en primeros auxilios y estimulación temprana, y ahora trabajo con una familia donde me valoran por mis conocimientos. Me han cambiado la vida.`}
+				nombre='Patricia Medina'
+				titulo='Empleada Doméstica con Especialización'
+			/>
+			<CardTestimonios
+				text={`Aprender con la ONG fue la mejor decisión. Me brindaron capacitaciones gratuitas y, gracias a eso, hoy tengo empleo en una casa donde confían en mí para cuidar a sus hijos. Me siento realizada y con ganas de seguir aprendiendo.`}
+				nombre='Sofía Cáceres'
+				titulo='Nana con Futuro'
+			/>
+			<CardTestimonios
+				text={`Antes, solo tenía experiencia empírica, pero con las capacitaciones en la ONG aprendí a ser una mejor cuidadora. Me ayudaron a conseguir trabajo y ahora me siento más segura y preparada. Estoy agradecida por esta oportunidad que ha mejorado mi vida.`}
+				nombre='Juana Espinoza'
+				titulo='Cuidadora Infantil'
+			/>
+			<CardTestimonios
+				text={`Mi sueño era trabajar con niños, pero no tenía las herramientas adecuadas. En la ONG me capacitaron y me conectaron con una familia maravillosa donde ahora trabajo como niñera. Nunca imaginé que podría crecer tanto profesionalmente.`}
+				nombre='Teresa Gutiérrez'
+				titulo='Niñera Especializada'
+			/>
+			<CardTestimonios
+				text={`Siempre trabajé en casas, pero sin preparación formal. La ONG me brindó conocimientos en crianza y nutrición infantil, lo que me ayudó a conseguir un mejor empleo. Hoy trabajo con confianza y seguridad, y sé que mi trabajo es valioso.`}
+				nombre='Marta Salazar'
+				titulo='Asistente del Hogar Profesional'
+			/>
+			<CardTestimonios
+				text={`Después de muchas dificultades, encontré en la ONG un lugar donde crecer. Me capacitaron en el cuidado infantil y me dieron la oportunidad de trabajar. Ahora tengo estabilidad y puedo ofrecerle un mejor futuro a mis hijos.`}
+				nombre='Valeria Montes'
+				titulo='Nana con Oportunidades'
+			/>
+		</div>
+	</div>
+</Layout>

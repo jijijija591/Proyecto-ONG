@@ -1,0 +1,13 @@
+---
+interface Props {
+	text: string;
+	href?: string;
+	fontClass?: "font-xl" | "font-lg" | "font-base" | "font-sm" | "font-xs";
+}
+
+const { text, href, fontClass } = Astro.props;
+---
+
+<a href={href} class={`inline-flex px-4 py-2.5 flex-col justify-center items-center gap-2.5 bg-seconday-2 font-bold rounded ${fontClass}`}>
+	{text}
+</a>

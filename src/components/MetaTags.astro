@@ -1,0 +1,56 @@
+---
+interface Props {
+	title: string;
+	description: string;
+	image?: string;
+	autor: string;
+	type: string;
+	keywords: string;
+}
+
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const { title, description, image, autor, type, keywords } = Astro.props;
+---
+
+<meta charset='utf-8' />
+<meta name='apple-mobile-web-app-capable' content='yes' />
+<meta name='title' content={title} />
+<meta name='description' content={description} />
+<meta name='application-name' content='Mujer, la Educación es Poder' />
+<meta name='author' content={autor} />
+<meta name='generator' content={Astro.generator} />
+<meta property='fb:profile_id' content='https://www.facebook.com/share/12AhWcB2KFK/' />
+<meta name='keywords' content={`${keywords}, inicio, ONG, empoderamiento femenino, educación, capacitación, transformación social, igualdad, mujeres, Perú, desarrollo social, nanayamasperu`} />
+
+<link rel='canonical' href={canonicalURL} />
+<meta name='viewport' content='width=device-width,initial-scale=1' />
+<meta name='creator' content={autor} />
+<meta name='publisher' content={autor} />
+<meta name='robots' content='index, follow' />
+<meta name='googlebot' content='index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1' />
+<meta name='format-detection' content='telephone=no, address=no, email=no' />
+<meta property='article:author' content={autor} />
+<link rel='icon' type='image/x-icon' href='/favicon.ico' />
+<link rel='mask-icon' href='/favicon.ico' color='#8D46E7' />
+<link rel='icon' type='image/svg+xml' href='/favicon.svg' />
+<meta property='og:type' content={type} />
+<meta property='og:url' content={Astro.url} />
+<meta property='og:title' content={title} />
+<meta property='og:site_name' content='Mujer, la Educación es Poder' />
+<meta property='og:description' content={description} />
+<meta property='og:article:author' content={autor} />
+<meta property='og:author' content={autor} />
+<meta property='og:image' content={image} />
+<meta property='og:image:secure_url' content={image} />
+<meta property='og:image:alt' content={title} />
+<meta property='og:image:width' content={image && image.length > 4 ? "958" : "1200"} />
+<meta property='og:image:height' content={image && image.length > 4 ? "540" : "630"} />
+<meta name='referrer' content='strict-origin-when-cross-origin' />
+<meta name='apple-mobile-web-app-title' content='Mujer, la Educación es Poder' />
+<meta name='mobile-web-app-capable' content='yes' />
+<meta name='twitter:card' content='summary_large_image' />
+<meta name='twitter:url' content={Astro.url} />
+<meta name='twitter:title' content={title} />
+<meta name='twitter:description' content={description} />
+<meta name='twitter:image' content={"a"} />
+<meta name='twitter:image:alt' content={title} />

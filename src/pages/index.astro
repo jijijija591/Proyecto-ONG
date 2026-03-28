@@ -1,0 +1,90 @@
+---
+import Objetivo from "../components/Objetivo.astro";
+import Problematica from "../components/Problematica.astro";
+import CardTestimonios from "../components/CardTestimonios.astro";
+import Button from "../components/Button.astro";
+import Layout from "@layouts/Layout.astro";
+---
+
+<Layout>
+	<!--Banner -->
+	<div class='flex flex-col items-start self-stretch justify-center w-full h-44 md:h-[298px] lg:h-[450px] xl:h-[528px] bg-[url(/imgs/BannerIndex.png)] bg-cover'>
+		<div class='flex flex-col justify-center items-start pl-8 sm:pl-10 lg:pl-20 xl:pl-32 my-auto font-heading1'>
+			<h1 class='pb-2 text-white'>Bienvenido a<br />ONG MUJER<br />LA EDUCACIÓN ES PODER</h1>
+			<!--Button -->
+			<Button text='Conócenos' href='conocenos' fontClass='font-lg' />
+		</div>
+	</div>
+	<!--Datos -->
+	<div class='flex py-8 md:py-8 xl:py-16 px-12 md:px-12 lg:px-24 flex-col items-center self-stretch gap-8 font-base font-bold bg-[url(/imgs/Datos.png)] bg-cover'>
+		<div class='flex justify-center items-center self-stretch'>
+			<p class='text-center font-lg font-bold'>
+				"Desde 2017, trabajamos para construir un mundo más justo empoderando a mujeres en situación de vulnerabilidad. Ofrecemos herramientas educativas, apoyo emocional y oportunidades que
+				transforman vidas y sociedades."
+			</p>
+		</div>
+		<div class='grid grid-cols-1 sm:flex justify-items-center place-items-center justify-center items-center gap-8 lg:gap-16'>
+			<div class='flex flex-col items-center gap-3 w-6/12'>
+				<p class='text-center'>Número de mujeres capacitadas</p>
+				<p class='text-center font-lg font-bold'>+1256</p>
+			</div>
+			<div class='w-full h-[2px] sm:w-[2px] lg:w-1 sm:h-20 lg:h-28 bg-black'></div>
+			<div class='flex flex-col items-center gap-3 w-6/12'>
+				<p class='text-center'>Talleres realizados</p>
+				<p class='text-center font-lg font-bold'>+83</p>
+			</div>
+		</div>
+	</div>
+	<!--Objetivos -->
+	<div class='flex flex-col items-center gap-6 self-stretch bg-[#FFC5EC] py-8 sm:py-4 md:py-5 xl:py-12 px-12 lg:px-16 xl:px-32 w-full'>
+		<h2 class='text-center font-xl xl:font-lg font-bold'>NUESTROS OBJETIVOS</h2>
+		<div class='grid grid-cols-1 sm:flex items-start justify-center gap-14'>
+			<Objetivo image='/imgs/Objetivo01.png' texto='Fomentar la igualdad de oportunidades de las mujeres' />
+			<Objetivo image='/imgs/Objetivo02.png' texto='Fomentar la igualdad de oportunidades de las mujeres' />
+			<Objetivo image='/imgs/Objetivo03.png' texto='Fomentar la igualdad de oportunidades de las mujeres' />
+		</div>
+	</div>
+	<!--Problematicas -->
+	<div class='flex flex-col py-8 xl:py-12 px-3 md:px-12 lg:px-16 xl:px-32 items-center gap-6 self-stretch'>
+		<h2 class='text-center font-xl xl:font-lg font-bold'>PROBLEMATICAS QUE ABORDAMOS</h2>
+		<div class='grid grid-cols-1 sm:grid-cols-2 gap-8 pb-6 justify-items-center font-sm'>
+			<Problematica iconSrc='/imgs/problematica01.png' title='1. Falta de formación educativa' description='La escasez de recursos económicos limita el acceso a la educación.' />
+			<Problematica iconSrc='/imgs/problematica02.png' title='2. Violencia de género' description='Apoyamos la prevención y recuperación de mujeres afectadas por violencia doméstica o social.' />
+			<Problematica iconSrc='/imgs/problematica03.png' title='3. Dificultades para el autoempleo' description='Fomentamos el espíritu emprendedor para promover su independencia económica.' />
+			<Problematica
+				iconSrc='/imgs/problematica04.png'
+				title='4. Crisis familiares y roles invertidos'
+				description='Ayudamos a conciliar la vida familiar con la laboral, ofreciendo orientación y apoyo psicológico.'
+			/>
+			<Problematica iconSrc='/imgs/problematica05.png' title='5. Marginalización y exclusión social' description='Creamos espacios seguros para impulsar su integración en la sociedad.' />
+			<Problematica
+				iconSrc='/imgs/problematica06.png'
+				title='6. Problemas emocionales y de salud mental'
+				description='Estamos desarrollando un servicio de primeros auxilios psicológicos para mujeres que sufren depresión, ansiedad y crisis emocionales.'
+			/>
+		</div>
+	</div>
+	<!--Frase -->
+	<div class='flex justify-center items-center self-stretch py-12 sm:py-10 lg:py-16 xl:py-20 px-3 sm:px-24 lg:px-32 bg-[url(/imgs/BannerFraseIndex.png)]'>
+		<p class='align-center text-center font-heading1 text-white'>Sé parte del cambio. Únete como voluntario o colabora con nuestra causa para transformar vidas.</p>
+	</div>
+	<!--Testimonios -->
+	<div class='flex flex-col justify-center items-center gap-2 sm:gap-8 xl:gap-10 self-stretch py-8 xl:py-12 md:px-12 lg:px-16 xl:px-24 w-auto'>
+		<h2 class='text-center font-xl font-bold'>TESTIMONIOS</h2>
+		<div class='grid grid-cols-1 sm:flex items-start gap-10 self-stretch p-3'>
+			<!--Testimonio01 -->
+			<CardTestimonios
+				text={`Gracias a la ONG 'Mujer, la Educación es Poder', recibí capacitación en estimulación temprana, primeros auxilios y crianza respetuosa. No solo aprendí, sino que también me ayudaron a conseguir trabajo como nana. Ahora tengo un empleo estable y me siento más segura y valorada.`}
+				nombre='Carmen López'
+				titulo='Trabajadora del Hogar Profesional'
+			/>
+			<!--Testimonio02 -->
+			<CardTestimonios
+				text={`Siempre quise mejorar mis oportunidades laborales, pero no sabía por dónde empezar. En la ONG me capacitaron en nutrición infantil y manejo de berrinches, y luego me ayudaron a encontrar trabajo en una familia que valora mi esfuerzo. Me siento empoderada y feliz con mi crecimiento profesional.`}
+				nombre='Sofía Cáceres'
+				titulo='Nana con Futuro'
+			/>
+		</div>
+		<Button text='Ver más' href='/testimonios/' fontClass='font-base' />
+	</div>
+</Layout>

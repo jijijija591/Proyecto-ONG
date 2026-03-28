@@ -1,0 +1,24 @@
+---
+interface Props {
+	text: string;
+	nombre: string;
+	titulo: string;
+	foto?: string;
+}
+
+const { text, nombre, titulo, foto } = Astro.props;
+---
+
+<div class='bg-fuchsia-100 rounded-[10px] shadow-[0px_4px_4px_0px_rgba(0,0,0,0.25)] border border-neutral-200 flex-col justify-center items-start gap-5 inline-flex overflow-hidden lg:gap-4 xl:gap-7'>
+	<div class='self-stretch px-5 pt-5 justify-center items-center gap-2.5 inline-flex font-xs md:font-sm lg:px-10 lg:pt-[30px] lg:font-base xl:font-sm 2xl:font-base'>
+		{text}
+	</div>
+	<div class='self-stretch px-5 py-5 bg-fuchsia-200 justify-start items-center gap-2.5 inline-flex md:py-3 lg:gap-5 xl:px-10 xl:py-5 xl:gap-5'>
+		{foto ? <img class='w-8 h-8 lg:w-12 lg:h-12 xl:w-14 xl:h-14 rounded-full border border-fuchsia-100' src={foto} /> : null}
+		<div class='grow shrink basis-0 flex-col justify-center items-start gap-1 xl:gap-2 inline-flex'>
+			<p class='text-center text-fuchsia-800 font-sm font-bold md:font-base md:font-bold'>{nombre}</p>
+			<p class='text-center text-fuchsia-700 font-xs md:font-sm'>{titulo}</p>
+		</div>
+		<img src='/icons/dobleComillas.svg' alt='comillas' class='w-4 h-4 lg:w-8 lg:h-8 xl:h-12 xl:w-12 relative opacity-80 overflow-hidden' loading='lazy' />
+	</div>
+</div>

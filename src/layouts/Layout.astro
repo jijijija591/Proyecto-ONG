@@ -1,0 +1,95 @@
+---
+import "@fontsource-variable/montserrat";
+import Nav from "@/components/Nav";
+import Footer from "@/components/Footer.astro";
+import MetaTags from "@/components/MetaTags.astro";
+import { ClientRouter } from "astro:transitions";
+
+interface Props {
+	title?: string;
+	description?: string;
+	image?: string;
+	autor?: string;
+	type?: string;
+	keywords?: string;
+}
+
+const {
+	title = "Inicio | Mujer, la Educación es Poder",
+	description = "Bienvenido a Mujer, la Educación es Poder. Desde 2017 trabajamos para transformar la vida de mujeres a través de la educación, capacitación y apoyo integral. Descubre nuestra labor y únete al cambio.",
+	image = "https://ongmespo.com/imgs/banner.jpg",
+	autor = "Mujer, la Educación es Poder",
+	type = "website",
+	keywords = "inicio, ONG, empoderamiento femenino, educación, capacitación, transformación social, igualdad, mujeres, Perú, desarrollo social, nanayamasperu",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang='es'>
+	<head>
+		<meta charset='UTF-8' />
+		<meta name='viewport' content='width=device-width' />
+		<link rel='icon' type='image/svg+xml' href='/favicon.svg' />
+		<meta name='generator' content={Astro.generator} />
+		<link rel='sitemap' href='/sitemap-index.xml' />
+		<title>{title}</title>
+		<ClientRouter />
+		<MetaTags title={title} description={description} image={image} autor={autor} type={type} keywords={keywords} />
+	</head>
+	<body class='text-neutral-950 flex flex-col lg:min-h-screen items-start font-base gap-2 md:gap-3 xl:gap-4'>
+		<Nav client:load transition:persist transition:animate='none' />
+		<div class='flex flex-col items-start w-full lg:flex-grow'>
+			<slot />
+		</div>
+		<Footer />
+	</body>
+</html>
+
+<style is:global>
+	@tailwind base;
+	@tailwind components;
+	@tailwind utilities;
+
+	@font-face {
+		font-family: "LostaMasta";
+		src: url("/fonts/LostaMasta.ttf") format("truetype");
+	}
+
+	@layer components {
+		.font-heading1 {
+			@apply font-lostamasta text-2xl font-normal lg:text-4xl xl:text-6xl;
+		}
+
+		.font-heading2 {
+			@apply font-lostamasta text-xl font-normal lg:text-3xl xl:text-4xl;
+		}
+
+		.font-heading3 {
+			@apply font-lostamasta text-base font-normal lg:text-2xl xl:text-3xl;
+		}
+
+		.font-heading4 {
+			@apply font-lostamasta text-xs font-normal lg:text-xl xl:text-2xl;
+		}
+
+		.font-xl {
+			@apply font-montserrat text-lg font-normal leading-tight lg:text-2xl lg:leading-tight xl:text-4xl xl:leading-tight;
+		}
+
+		.font-lg {
+			@apply font-montserrat text-base font-normal leading-tight lg:text-xl lg:leading-tight xl:text-3xl xl:leading-tight;
+		}
+
+		.font-base {
+			@apply font-montserrat text-sm font-normal leading-tight lg:text-lg lg:leading-tight xl:text-2xl xl:leading-tight;
+		}
+
+		.font-sm {
+			@apply font-montserrat text-xs font-normal leading-tight lg:text-sm lg:leading-tight xl:text-xl xl:leading-tight;
+		}
+
+		.font-xs {
+			@apply font-montserrat text-xs leading-tight font-normal lg:text-xs lg:leading-tight xl:text-base xl:leading-tight;
+		}
+	}
+</style>

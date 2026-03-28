@@ -1,0 +1,55 @@
+---
+import { Image } from "astro:assets";
+---
+
+<footer class='lg:flex hidden px-2.5 flex-col justify-center items-center self-stretch bg-seconday-2'>
+	<div class='pt-6 pb-4 flex justify-center items-start gap-20 self-stretch'>
+		<div class='max-w-72 w-full lg:w-auto flex flex-col justify-center items-end gap-2.5 self-stretch'>
+			<Image src='/logos/logo negro.png' width={150} height={161} alt='logo' class='w-24 h-24 lg:w-28 lg:h-28 xl:w-[150px] xl:h-[161px]' />
+		</div>
+		<div class='px-6 xl:px-12 flex flex-col justify-center items-center gap-2.5 border-neutral-800 border-x'>
+			<p class='font-sm w-full font-bold'>Mujer - Educación es Poder</p>
+			<ul class='font-xs font-bold list-disc w-full ml-8'>
+				<li><a href='/conocenos/' class='block mb-1'>Conócenos</a></li>
+				<li><a href='/que-hacemos/' class='block mb-1'>¿Qué hacemos?</a></li>
+				<li><a href='/testimonios/' class='block mb-1'>Testimonios</a></li>
+				<li><a href='/empleos/' class='block mb-1'>Encuentra empleo</a></li>
+				<li><a href='/contacto/' class='block mb-1'>Contáctanos</a></li>
+			</ul>
+		</div>
+		<div class='flex flex-col items-start gap-4 xl:gap-6'>
+			<div class='flex flex-col items-start gap-1 xl:gap-2.5'>
+				<p class='font-sm font-bold'>Llámanos</p>
+				<div class='flex items-center gap-1'>
+					<a href='https://wa.me/51908915284' class='flex p-1 lg:p-1.5 xl:p-2 justify-center items-center gap-2.5 font-xs bg-neutral-950 rounded text-neutral-50'>+51 908 915 284</a>
+					<Image src='/icons/QR Code.svg' alt='codigo qr' width={36} height={36} class='w-5 h-5 lg:w-7 lg:h-7 xl:w-9 xl:h-9' />
+				</div>
+			</div>
+			<div class='flex flex-col items-start xl:gap-2.5 gap-1 self-stretch'>
+				<p class='font-sm font-bold'>Nuestras redes sociales</p>
+				<div class='flex items-start gap-4'>
+					<a href='https://www.facebook.com/share/12AhWcB2KFK/'>
+						<Image src='/logos/Facebook.svg' alt='facebook' width={32} height={32} class='w-5 h-5 xl:w-8 xl:h-8' />
+					</a>
+					<a href='https://www.instagram.com/ongmujereducacionespoder/'>
+						<Image src='/logos/Instagram.svg' alt='instagram' width={32} height={32} class='w-5 h-5 xl:w-8 xl:h-8' />
+					</a>
+					<a href='https://www.tiktok.com/@ong.mujeresp'>
+						<Image src='/logos/Tik Tok.svg' alt='tik tok' width={32} height={32} class='w-5 h-5 xl:w-8 xl:h-8' />
+					</a>
+					<a href='https://wa.me/51908915284'>
+						<Image src='/logos/Whatsapp.svg' alt='whatsapp' width={32} height={32} class='w-5 h-5 xl:w-8 xl:h-8' />
+					</a>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class='px-24 py-4 flex justify-between items-center self-stretch flex-wrap border-neutral-800 border-t'>
+		<div class='flex items-center gap-4'>
+			<a href='/terminos' class='font-xs font-bold'>Términos y condiciones</a>
+			<div class='h-2.5 w-0.5 bg-neutral-950'></div>
+			<a href='/politicaDatos' class='font-xs font-bold'>Política de datos</a>
+		</div>
+		<p class='font-xs font-bold'>Copyright © 2024 Mujer - Educación es Poder</p>
+	</div>
+</footer>

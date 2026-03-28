@@ -1,0 +1,17 @@
+---
+import { Image } from "astro:assets";
+
+const { iconSrc, title, description } = Astro.props;
+---
+
+<div class='flex py-4 items-center gap-4 w-full'>
+	<div class='flex min-w-16 min-h-16 size-16 xl:size-24 justify-center items-center'>
+		<Image width={512} height={512} src={iconSrc} alt='icono de problematica' />
+	</div>
+	<div class='flex flex-1 flex-col items-start w-auto'>
+		<p class='font-bold font-lg xl:font-base'>{title}</p>
+		<div class='flex justify-center items-center self-stretch font-lg xl:font-sm'>
+			<p>{description}</p>
+		</div>
+	</div>
+</div>
